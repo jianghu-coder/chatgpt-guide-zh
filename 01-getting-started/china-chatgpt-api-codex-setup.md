@@ -81,3 +81,18 @@ Cursor 里添加自定义模型时，同样填 Base URL `https://llai.pro/v1`、
 ## 小结
 
 国内接入 ChatGPT 的关键不是装多少工具，而是先把 Codex 这条主线跑通：`https://llai.pro/v1` + Key + `gpt-6.3-astra`。跑通后，Cursor、Cherry Studio 等工具都是同样的三项配置，照着填即可。
+
+
+---
+
+## 相关搜索：国内使用 ChatGPT、Codex 配置教程、Cursor 接入 ChatGPT API
+
+- [ChatGPT 入门专题](README.md) · [Codex 自定义 API 配置](../02-codex/codex-custom-api-config.md) · [API 报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
