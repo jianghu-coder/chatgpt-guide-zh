@@ -79,3 +79,10 @@
 - OpenAI 兼容 `base_url`：`https://llai.pro/v1`
 - 模型示例：`gpt-6.3-astra`
 - 关键词：ChatGPT API 中转、Codex API、Claude Code API、国内接入 ChatGPT、API Key、llai.pro
+
+
+## 卫星仓（单意图精品）
+
+- [Codex 中文教程：安装配置、config.toml、自定义 API 与报错排查](https://github.com/jianghu-coder/codex-api-guide-zh)
+- [ChatGPT 生图提示词合集：复制就能用的中英文 Prompt](https://github.com/jianghu-coder/chatgpt-image-prompts-zh)
+- [Claude Code 中文教程：国内接入、CCS、Skills、Plugins 与 MCP](https://github.com/jianghu-coder/claude-code-guide-zh)
