@@ -82,3 +82,18 @@ codex exec --skip-git-repo-check "请只回复：连接成功"
 - **密钥泄露**：真实 Key 不要进 Git、README 或截图，展示时用 `sk-xxxxxx` 占位。
 
 仍定位不了时运行 `codex doctor`，它会检查安装、配置、认证、沙箱与网络，比反复重装省时间。
+
+
+---
+
+## 相关搜索：Codex 配置教程、Codex 自定义 API、config.toml 怎么写、Codex 报错排查
+
+- [Codex 专题](README.md) · [国内使用 ChatGPT / Codex](../01-getting-started/china-chatgpt-api-codex-setup.md) · [Codex API 报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
