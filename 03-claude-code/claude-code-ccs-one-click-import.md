@@ -64,3 +64,18 @@ Model：gpt-6.3-astra
 ## 小结
 
 顺序记住：先 ChatGPT/Codex 主线（`https://llai.pro/v1` + `gpt-6.3-astra`），再一键导入 Claude Code（根域名、不加 `/v1`）。用 CCS 统一管理配置，新手也能稳定用 AI 改代码，少走弯路。
+
+
+---
+
+## 相关搜索：Claude Code 配置教程、CC Switch 一键导入、Claude Code 404 报错
+
+- [Claude Code 专题](README.md) · [Codex 配置教程](../02-codex/codex-custom-api-config.md) · [报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
