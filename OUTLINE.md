@@ -420,77 +420,77 @@ Day2：S11 Codex额度与5小时限额、Plus够不够（截图：额度面板�
 ## 01 入门与国内接入（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|1.11|ChatGPT 注册登录验证码教程 chatgpt-signup-login-code|📸待实操截图|S级；截图：登录成功页打码|
-|1.12|ChatGPT Plus 付款失败付了还是 Free 怎么办 chatgpt-plus-payment-failed|📸待实操截图|S级；截图：订阅状态|
-|1.13|ChatGPT 免费版够不够 免费 vs Plus vs API 对比 chatgpt-free-vs-plus-vs-api|📸待实操截图|S级；额度价格对照表|
-|1.14|ChatGPT 手机 App 国内下载登录教程 chatgpt-mobile-app-login|📸待实操截图|S级；App截图|
-|1.15|ChatGPT 写作办公提示词入门 chatgpt-writing-office-prompts|✍️待新写|周报/邮件/总结模板|
-|1.16|ChatGPT 分析 PDF Excel 文件教程 chatgpt-file-pdf-excel-analysis|📸待实操截图|上传分析截图|
-|1.17|ChatGPT 深度研究联网搜索 GPTs 用法 chatgpt-deep-research-gpts|📸待实操截图|功能入口截图|
-|1.18|ChatGPT 账号被封风控避坑 chatgpt-account-ban-risk|✍️待新写|合规使用边界|
+|1.11|[ChatGPT 注册登录验证码教程 chatgpt-signup-login-code](01-getting-started/1-11-chatgpt-chatgpt-signup-login-code.md)|📸待实操截图|S级；截图：登录成功页打码|
+|1.12|[ChatGPT Plus 付款失败付了还是 Free 怎么办 chatgpt-plus-payment-failed](01-getting-started/1-12-chatgpt-plus-free-chatgpt-plus-payment.md)|📸待实操截图|S级；截图：订阅状态|
+|1.13|[ChatGPT 免费版够不够 免费 vs Plus vs API 对比 chatgpt-free-vs-plus-vs-api](01-getting-started/1-13-chatgpt-vs-plus-vs-api-chatgpt.md)|📸待实操截图|S级；额度价格对照表|
+|1.14|[ChatGPT 手机 App 国内下载登录教程 chatgpt-mobile-app-login](01-getting-started/1-14-chatgpt-app-chatgpt-mobile-app-login.md)|📸待实操截图|S级；App截图|
+|1.15|[ChatGPT 写作办公提示词入门 chatgpt-writing-office-prompts](01-getting-started/1-15-chatgpt-chatgpt-writing-office-prompts.md)|✍️待新写|周报/邮件/总结模板|
+|1.16|[ChatGPT 分析 PDF Excel 文件教程 chatgpt-file-pdf-excel-analysis](01-getting-started/1-16-chatgpt-pdf-excel-chatgpt-file-pdf.md)|📸待实操截图|上传分析截图|
+|1.17|[ChatGPT 深度研究联网搜索 GPTs 用法 chatgpt-deep-research-gpts](01-getting-started/1-17-chatgpt-gpts-chatgpt-deep-research-gpts.md)|📸待实操截图|功能入口截图|
+|1.18|[ChatGPT 账号被封风控避坑 chatgpt-account-ban-risk](01-getting-started/1-18-chatgpt-chatgpt-account-ban-risk.md)|✍️待新写|合规使用边界|
 
 ## 02 Codex 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|2.23|Codex 国内完整教程保姆级总纲 codex-china-complete-guide|📸待实操截图|S级hub；安装到第一条指令|
-|2.24|Codex 额度 5 小时限额 Plus 够不够 codex-quota-limit-plus|📸待实操截图|S级；额度面板截图|
+|2.23|[Codex 国内完整教程保姆级总纲 codex-china-complete-guide](02-codex/2-23-codex-codex-china-complete-guide.md)|📸待实操截图|S级hub；安装到第一条指令|
+|2.24|[Codex 额度 5 小时限额 Plus 够不够 codex-quota-limit-plus](02-codex/2-24-codex-5-plus-codex-quota-limit.md)|📸待实操截图|S级；额度面板截图|
 
 ## 03 Claude Code 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|3.12|Claude Code 国内安装配置保姆级 claude-code-china-setup-guide|📸待实操截图|S级hub|
-|3.13|Claude Code settings.json 配 base_url claude-code-settings-base-url|📸待实操截图|S级；配置截图|
-|3.14|Claude Code 上下文满了 compact 怎么办 claude-code-context-compact|📸待实操截图|上下文占用截图|
-|3.15|Claude Code 权限模式怎么选 claude-code-permission-modes|✍️待新写|权限弹窗截图|
-|3.16|Claude Code vs Codex 实测对比 claude-code-vs-codex|📸待实操截图|同任务对照|
-|3.17|Claude Code 401 403 报错排查 claude-code-401-403-error|📸待实操截图|报错原文|
-|3.18|Claude Code 省钱模型分流 claude-code-cost-saving-models|✍️待新写|大小模型分工|
-|3.19|Claude Code Hooks 自动检查实操 claude-code-hooks-automation|📸待实操截图|hooks运行截图|
-|3.20|Claude Code 桌面版与 VS Code 插件 claude-code-desktop-vscode|📸待实操截图|界面截图|
+|3.12|[Claude Code 国内安装配置保姆级 claude-code-china-setup-guide](03-claude-code/3-12-claude-code-claude-code-china-setup.md)|📸待实操截图|S级hub|
+|3.13|[Claude Code settings.json 配 base_url claude-code-settings-base-url](03-claude-code/3-13-claude-code-settings-json-base-url.md)|📸待实操截图|S级；配置截图|
+|3.14|[Claude Code 上下文满了 compact 怎么办 claude-code-context-compact](03-claude-code/3-14-claude-code-compact-claude-code-context.md)|📸待实操截图|上下文占用截图|
+|3.15|[Claude Code 权限模式怎么选 claude-code-permission-modes](03-claude-code/3-15-claude-code-claude-code-permission-modes.md)|✍️待新写|权限弹窗截图|
+|3.16|[Claude Code vs Codex 实测对比 claude-code-vs-codex](03-claude-code/3-16-claude-code-vs-codex-claude-code.md)|📸待实操截图|同任务对照|
+|3.17|[Claude Code 401 403 报错排查 claude-code-401-403-error](03-claude-code/3-17-claude-code-401-403-claude-code.md)|📸待实操截图|报错原文|
+|3.18|[Claude Code 省钱模型分流 claude-code-cost-saving-models](03-claude-code/3-18-claude-code-claude-code-cost-saving.md)|✍️待新写|大小模型分工|
+|3.19|[Claude Code Hooks 自动检查实操 claude-code-hooks-automation](03-claude-code/3-19-claude-code-hooks-claude-code-hooks.md)|📸待实操截图|hooks运行截图|
+|3.20|[Claude Code 桌面版与 VS Code 插件 claude-code-desktop-vscode](03-claude-code/3-20-claude-code-vs-code-claude-code.md)|📸待实操截图|界面截图|
 
 ## 04 API工具接入（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|4.61|AI 工具兼容矩阵总表 哪个工具支持哪种协议 ai-tools-compatibility-matrix|📸待实操截图|S级hub；矩阵表|
-|4.62|Cursor Cline Cherry Studio 三选一 cursor-cline-cherry-studio-compare|📸待实操截图|S级；三工具设置页|
+|4.61|[AI 工具兼容矩阵总表 哪个工具支持哪种协议 ai-tools-compatibility-matrix](04-api/4-61-ai-ai-tools-compatibility-matrix.md)|📸待实操截图|S级hub；矩阵表|
+|4.62|[Cursor Cline Cherry Studio 三选一 cursor-cline-cherry-studio-compare](04-api/4-62-cursor-cline-cherry-studio-cursor-cline.md)|📸待实操截图|S级；三工具设置页|
 
 ## 05 报错排查（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|5.12|401 Incorrect API key 报错怎么办 error-401-incorrect-api-key|📸待实操截图|S级|
-|5.13|403 Forbidden 地区不支持报错 error-403-forbidden-region|📸待实操截图|S级|
-|5.14|404 model not found 模型不存在 error-404-model-not-found|📸待实操截图|S级|
-|5.15|429 限流还是额度用完怎么分 error-429-rate-limit-quota|📸待实操截图|S级|
-|5.16|500 502 503 服务错误重试 error-500-502-503-retry|📸待实操截图|S级|
-|5.17|请求超时 ECONNRESET 连接重置 error-timeout-econnreset|📸待实操截图|S级|
-|5.18|流式输出中断 stream 断开 error-stream-interrupted|✍️待新写|中断截图|
-|5.19|JSON 解析失败结构化输出报错 error-json-parse-structured-output|✍️待新写|JSON示例|
-|5.20|base_url 少 v1 多 v1 填错报错 error-base-url-v1-wrong|📸待实操截图|S级|
-|5.21|config.toml 不生效配置没加载 error-config-toml-not-loaded|📸待实操截图|S级|
-|5.22|Windows 安装 Node Git 报错 error-windows-node-git-install|📸待实操截图|报错截图|
-|5.23|Mac 权限与命令找不到报错 error-mac-permission-command-not-found|✍️待新写|终端截图|
-|5.24|登录验证码收不到怎么办 error-login-code-not-received|✍️待新写|排查清单|
+|5.12|[401 Incorrect API key 报错怎么办 error-401-incorrect-api-key](05-troubleshooting/5-12-401-incorrect-api-key-error-401.md)|📸待实操截图|S级|
+|5.13|[403 Forbidden 地区不支持报错 error-403-forbidden-region](05-troubleshooting/5-13-403-forbidden-error-403-forbidden-region.md)|📸待实操截图|S级|
+|5.14|[404 model not found 模型不存在 error-404-model-not-found](05-troubleshooting/5-14-404-model-not-found-error-404.md)|📸待实操截图|S级|
+|5.15|[429 限流还是额度用完怎么分 error-429-rate-limit-quota](05-troubleshooting/5-15-429-error-429-rate-limit-quota.md)|📸待实操截图|S级|
+|5.16|[500 502 503 服务错误重试 error-500-502-503-retry](05-troubleshooting/5-16-500-502-503-error-500-502.md)|📸待实操截图|S级|
+|5.17|[请求超时 ECONNRESET 连接重置 error-timeout-econnreset](05-troubleshooting/5-17-econnreset-error-timeout-econnreset.md)|📸待实操截图|S级|
+|5.18|[流式输出中断 stream 断开 error-stream-interrupted](05-troubleshooting/5-18-stream-error-stream-interrupted.md)|✍️待新写|中断截图|
+|5.19|[JSON 解析失败结构化输出报错 error-json-parse-structured-output](05-troubleshooting/5-19-json-error-json-parse-structured-output.md)|✍️待新写|JSON示例|
+|5.20|[base_url 少 v1 多 v1 填错报错 error-base-url-v1-wrong](05-troubleshooting/5-20-base-url-v1-v1-error-base.md)|📸待实操截图|S级|
+|5.21|[config.toml 不生效配置没加载 error-config-toml-not-loaded](05-troubleshooting/5-21-config-toml-error-config-toml-not.md)|📸待实操截图|S级|
+|5.22|[Windows 安装 Node Git 报错 error-windows-node-git-install](05-troubleshooting/5-22-windows-node-git-error-windows-node.md)|📸待实操截图|报错截图|
+|5.23|[Mac 权限与命令找不到报错 error-mac-permission-command-not-found](05-troubleshooting/5-23-mac-error-mac-permission-command-not.md)|✍️待新写|终端截图|
+|5.24|[登录验证码收不到怎么办 error-login-code-not-received](05-troubleshooting/5-24-error-login-code-not-received.md)|✍️待新写|排查清单|
 
 ## 06 对比选型省钱（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|6.19|API 中转站怎么选避坑 倍率降智跑路 api-relay-choose-avoid-pitfalls|📸待实操截图|S级；降智检测|
-|6.20|免费 API 低价套餐真相 free-api-cheap-plan-truth|✍️待新写|S级；限制对照|
+|6.19|[API 中转站怎么选避坑 倍率降智跑路 api-relay-choose-avoid-pitfalls](06-comparison/6-19-api-api-relay-choose-avoid-pitfalls.md)|📸待实操截图|S级；降智检测|
+|6.20|[免费 API 低价套餐真相 free-api-cheap-plan-truth](06-comparison/6-20-api-free-api-cheap-plan-truth.md)|✍️待新写|S级；限制对照|
 
 ## 08 MCP 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|8.32|Playwright MCP 浏览器自动化实操 playwright-mcp-browser-automation|📸待实操截图|运行截图|
+|8.32|[Playwright MCP 浏览器自动化实操 playwright-mcp-browser-automation](08-mcp/8-32-playwright-mcp-playwright-mcp-browser-automation.md)|📸待实操截图|运行截图|
 
 ## 09 Skills 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|9.32|Skills 安装来源安全避坑 skills-install-safety|✍️待新写|来源检查清单|
+|9.32|[Skills 安装来源安全避坑 skills-install-safety](09-skills/9-32-skills-skills-install-safety.md)|✍️待新写|来源检查清单|
 
 ## 11 实战应用（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|11.32|RAG 知识库最小闭环实操 rag-knowledge-base-minimal|📸待实操截图|问答截图|
-|11.33|智能客服架构与成本估算 ai-customer-service-architecture-cost|✍️待新写|架构图+成本表|
-|11.34|团队一人一 Key 限额分账 team-api-key-quota-billing|📸待实操截图|控制台截图|
-|11.35|提示词模板 12 个可复制 prompt-templates-12-copyable|✍️待新写|模板库引流页|
+|11.32|[RAG 知识库最小闭环实操 rag-knowledge-base-minimal](11-practice/11-32-rag-rag-knowledge-base-minimal.md)|📸待实操截图|问答截图|
+|11.33|[智能客服架构与成本估算 ai-customer-service-architecture-cost](11-practice/11-33-ai-customer-service-architecture-cost.md)|✍️待新写|架构图+成本表|
+|11.34|[团队一人一 Key 限额分账 team-api-key-quota-billing](11-practice/11-34-key-team-api-key-quota-billing.md)|📸待实操截图|控制台截图|
+|11.35|[提示词模板 12 个可复制 prompt-templates-12-copyable](11-practice/11-35-12-prompt-templates-12-copyable.md)|✍️待新写|模板库引流页|
