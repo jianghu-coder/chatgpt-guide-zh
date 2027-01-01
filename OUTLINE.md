@@ -370,3 +370,127 @@
 > 📸待实操截图 111 篇：02 专题 2.17-2.19（3）、03 专题 3.6-3.7（2）、04 专题 4.6-4.57（52 个工具接入）、10 专题 10.1-10.28（28 个插件）、11 专题 11.1-11.28（28 个实战）。每篇截图清单：①设置/安装界面 ②关键字段填写（Key 打码）③成功验证结果，逐篇明细见对应行。
 > 🔄待迁移 155 篇：按源编号从 sub2_doc 对应目录取稿改写（csdn55 已全部分配到 01-11 专题；接入57 中 52 篇在 04、其余 5 篇在 02/03 且为📸；生图52 在 07；推广108 分别在 08/09/10/11），迁移时统一模型口径 gpt-6.3-astra、地址 llai.pro/v1。
 > 优先级建议：先补 04 接入截图（搜索量最大）→05 排错新写→07 生图迁移→08/09/10 扩展→11 实战复盘。
+
+
+---
+
+# 全局修订版（2027-01-01，权威口径，覆盖上方旧排序）
+
+> 依据：头部中文教程仓结构（AI-Coding-Guide-Zh 38篇任务制、claude-howto-zh-cn 路径制、awesome-chatgpt-zh 资源制、hello-agents 16章原理到实战、纽智 llm-api-setup-guides 搜索意图制、4sapi-docs 331篇仅2星=堆量无效）、官方文档（ChatGPT/Codex/Claude Code）、CSDN 热门（Codex配置7.1万、国内使用3.3万/1.1万、Claude Code国内1.9万、报错401/429/404系列）、llai.blog 已有方向（账号/付款/401/Plus vs API/RAG/JSON/提示词/团队Key）、Google 搜索同类仓 SEO（痛点长尾+配置/报错/工作流/替代方案+漏斗引流）。只学选题结构，不抄内容。sub2_doc 素材有无不决定选题，用户搜索需求决定选题。
+
+## 评估结论（过重/过轻）
+- 过重（素材带偏）：04 工具接入60篇（57工具逐个接入）、07 生图59篇（52单图主题）、08 MCP/09 Skills/10 Plugins 各约31篇单点、11 泛实战31篇。合计约212篇占2/3，却是低搜索量长尾；且与3卫星仓（Codex35/生图62/Claude约35篇）大面积重复。
+- 过轻（高搜索量）：01 入门国内仅10篇、03 Claude仅11篇、05 报错仅11篇、06 对比省钱18篇。CSDN/Google 验证的最高流量恰是：国内使用、保姆级配置、报错码、免费/低价、对比避坑——原提纲最薄。
+- 缺失：ChatGPT 本体使用（注册登录验证码、Plus付款、免费vs Plus、手机App、写作办公、文件分析、深度研究/GPTs、账号风控）、报错码逐个页、RAG/智能客服/团队Key/JSON结构化输出、工具兼容矩阵总表、中转站避坑。
+- 顺序问题：原序 04工具-05报错-06对比-07生图-08MCP 打断编程学习路径；报错应紧跟配置随查，选型省钱应在工具接入前，生图是独立支线不应插在编程进阶前。
+
+## 修订后学习路径（顺序）
+01 入门国内 -> 02 Codex / 03 Claude（二选一先学）-> 05 报错（随查索引）-> 06 对比选型省钱 -> 04 工具接入 -> 11 实战应用 -> 07 生图（独立支线）-> 08 MCP -> 09 Skills -> 10 Plugins/Hooks/Subagent（进阶）
+
+## 每专题目标篇数与优先级（活跃写作口径）
+|专题|原篇数|目标篇数|优先级|说明|
+|---|---|---|---|---|
+|01 入门与国内接入|10|18|S|补ChatGPT本体+账号付款免费|
+|02 Codex|22|24|S|补保姆级总纲+额度，深挖归卫星仓|
+|03 Claude Code|11|20|S|补国内配置/命令/报错/省钱|
+|04 API工具接入|60|24|A|只留头部工具+兼容矩阵，长尾降级|
+|05 报错排查|11|24|S|报错码逐个页，CSDN验证最高频|
+|06 对比选型省钱|18|20|S|补中转避坑+免费低价真相|
+|07 AI生图|59|16|A|主仓只做总纲分类，单图归卫星仓|
+|08 MCP|31|14|A|只留头部Server+实操|
+|09 Skills|31|14|A|只留头部Skill+安全安装|
+|10 Plugins/Hooks/Subagent|31|12|B|进阶最后写|
+|11 实战应用|31|20|A|补RAG/客服/团队Key/提示词模板|
+活跃目标合计206篇，每天10篇约21天写完S+A主体；其余旧选题降级/已砍（见下），文件不删。
+
+## 已砍/降级清单（已砍：不再写，提纲标注、占位文件保留不删）
+- 已砍（主仓）：07 单图主题逐个成篇约43篇（归 chatgpt-image-prompts-zh 卫星仓，主仓只留总纲/分类/参数/避坑16篇）。
+- 已砍（主仓）：04 冷门工具逐个接入约36篇（只留 Cursor/VS Code/Cline/Cherry Studio/Continue/OpenCode/Trae/Aider/Windsurf/Roo Code 等头部+兼容矩阵；其余合并进矩阵表一行，不单独成篇）。
+- 降级B（最后写或合并）：08 MCP 单点约17篇、09 Skills 单点约17篇、10 Plugins/Hooks/Subagent 单点约19篇、11 泛实战约11篇——只保留有搜索量/可实操截图者，其余合并为索引表。
+- 降级（去重）：与卫星仓重复的 Codex/Claude/生图深挖选题，主仓只写总纲hub并链卫星仓，不重复写正文。
+- 原则：没有真实截图/实操记录的选题不硬凑篇数；堆量仓（331篇2星）已证明无效。
+
+## S级清单前20篇（每天10篇，照此实操+截图，2天写完）
+Day1：S1 Codex国内完整教程保姆级总纲（截图：安装成功+第一条指令）；S2 Claude Code国内安装配置保姆级（截图：版本+首问成功）；S3 ChatGPT注册登录验证码全流程（截图：登录成功页，打码）；S4 ChatGPT Plus付款失败/付了还是Free（截图：订阅状态页）；S5 免费版够不够：免费vs Plus vs API（截图：三者额度/价格对照表）；S6 401 Incorrect API key 报错（截图：报错原文+改对后成功）；S7 429限流 vs 额度用完怎么分（截图：429原文+用量面板）；S8 404 model not found 模型名填错（截图：模型列表+改对）；S9 base_url少/v1多/v1报错（截图：错误与正确配置对照）；S10 中转站怎么选避坑：倍率/降智/跑路信号（截图：降智检测结果）。
+Day2：S11 Codex额度与5小时限额、Plus够不够（截图：额度面板）；S12 Claude Code settings.json配base_url（截图：配置文件+成功回复）；S13 Codex config.toml不生效排查（截图：config+生效验证）；S14 ChatGPT手机App国内下载登录（截图：App登录页）；S15 403/地区不支持/账号风控避坑（截图：报错页）；S16 500/502/503与超时ECONNRESET（截图：报错+重试成功）；S17 免费API/低价套餐真相（截图：价格与限制对照）；S18 Cursor/Cline/Cherry Studio三选一（截图：三工具设置页）；S19 工具兼容矩阵总表（截图：矩阵表+任一工具跑通）；S20 一个Key三端复用实操复盘（截图：三端同Key成功）。
+每篇固定结构：搜索问题原话标题-3步结论-实操步骤-截图-报错对照-下一步链接-llai.pro入口（自然植入，不硬广）。
+
+## 新增选题（占位由workflow自动生成，不覆盖已写文件）
+
+## 01 入门与国内接入（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|1.11|ChatGPT 注册登录验证码教程 chatgpt-signup-login-code|📸待实操截图|S级；截图：登录成功页打码|
+|1.12|ChatGPT Plus 付款失败付了还是 Free 怎么办 chatgpt-plus-payment-failed|📸待实操截图|S级；截图：订阅状态|
+|1.13|ChatGPT 免费版够不够 免费 vs Plus vs API 对比 chatgpt-free-vs-plus-vs-api|📸待实操截图|S级；额度价格对照表|
+|1.14|ChatGPT 手机 App 国内下载登录教程 chatgpt-mobile-app-login|📸待实操截图|S级；App截图|
+|1.15|ChatGPT 写作办公提示词入门 chatgpt-writing-office-prompts|✍️待新写|周报/邮件/总结模板|
+|1.16|ChatGPT 分析 PDF Excel 文件教程 chatgpt-file-pdf-excel-analysis|📸待实操截图|上传分析截图|
+|1.17|ChatGPT 深度研究联网搜索 GPTs 用法 chatgpt-deep-research-gpts|📸待实操截图|功能入口截图|
+|1.18|ChatGPT 账号被封风控避坑 chatgpt-account-ban-risk|✍️待新写|合规使用边界|
+
+## 02 Codex 专题（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|2.23|Codex 国内完整教程保姆级总纲 codex-china-complete-guide|📸待实操截图|S级hub；安装到第一条指令|
+|2.24|Codex 额度 5 小时限额 Plus 够不够 codex-quota-limit-plus|📸待实操截图|S级；额度面板截图|
+
+## 03 Claude Code 专题（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|3.12|Claude Code 国内安装配置保姆级 claude-code-china-setup-guide|📸待实操截图|S级hub|
+|3.13|Claude Code settings.json 配 base_url claude-code-settings-base-url|📸待实操截图|S级；配置截图|
+|3.14|Claude Code 上下文满了 compact 怎么办 claude-code-context-compact|📸待实操截图|上下文占用截图|
+|3.15|Claude Code 权限模式怎么选 claude-code-permission-modes|✍️待新写|权限弹窗截图|
+|3.16|Claude Code vs Codex 实测对比 claude-code-vs-codex|📸待实操截图|同任务对照|
+|3.17|Claude Code 401 403 报错排查 claude-code-401-403-error|📸待实操截图|报错原文|
+|3.18|Claude Code 省钱模型分流 claude-code-cost-saving-models|✍️待新写|大小模型分工|
+|3.19|Claude Code Hooks 自动检查实操 claude-code-hooks-automation|📸待实操截图|hooks运行截图|
+|3.20|Claude Code 桌面版与 VS Code 插件 claude-code-desktop-vscode|📸待实操截图|界面截图|
+
+## 04 API工具接入（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|4.61|AI 工具兼容矩阵总表 哪个工具支持哪种协议 ai-tools-compatibility-matrix|📸待实操截图|S级hub；矩阵表|
+|4.62|Cursor Cline Cherry Studio 三选一 cursor-cline-cherry-studio-compare|📸待实操截图|S级；三工具设置页|
+
+## 05 报错排查（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|5.12|401 Incorrect API key 报错怎么办 error-401-incorrect-api-key|📸待实操截图|S级|
+|5.13|403 Forbidden 地区不支持报错 error-403-forbidden-region|📸待实操截图|S级|
+|5.14|404 model not found 模型不存在 error-404-model-not-found|📸待实操截图|S级|
+|5.15|429 限流还是额度用完怎么分 error-429-rate-limit-quota|📸待实操截图|S级|
+|5.16|500 502 503 服务错误重试 error-500-502-503-retry|📸待实操截图|S级|
+|5.17|请求超时 ECONNRESET 连接重置 error-timeout-econnreset|📸待实操截图|S级|
+|5.18|流式输出中断 stream 断开 error-stream-interrupted|✍️待新写|中断截图|
+|5.19|JSON 解析失败结构化输出报错 error-json-parse-structured-output|✍️待新写|JSON示例|
+|5.20|base_url 少 v1 多 v1 填错报错 error-base-url-v1-wrong|📸待实操截图|S级|
+|5.21|config.toml 不生效配置没加载 error-config-toml-not-loaded|📸待实操截图|S级|
+|5.22|Windows 安装 Node Git 报错 error-windows-node-git-install|📸待实操截图|报错截图|
+|5.23|Mac 权限与命令找不到报错 error-mac-permission-command-not-found|✍️待新写|终端截图|
+|5.24|登录验证码收不到怎么办 error-login-code-not-received|✍️待新写|排查清单|
+
+## 06 对比选型省钱（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|6.19|API 中转站怎么选避坑 倍率降智跑路 api-relay-choose-avoid-pitfalls|📸待实操截图|S级；降智检测|
+|6.20|免费 API 低价套餐真相 free-api-cheap-plan-truth|✍️待新写|S级；限制对照|
+
+## 08 MCP 专题（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|8.32|Playwright MCP 浏览器自动化实操 playwright-mcp-browser-automation|📸待实操截图|运行截图|
+
+## 09 Skills 专题（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|9.32|Skills 安装来源安全避坑 skills-install-safety|✍️待新写|来源检查清单|
+
+## 11 实战应用（新增）
+|序号|长尾标题|状态|一句话提纲＋待补|
+|---|---|---|---|
+|11.32|RAG 知识库最小闭环实操 rag-knowledge-base-minimal|📸待实操截图|问答截图|
+|11.33|智能客服架构与成本估算 ai-customer-service-architecture-cost|✍️待新写|架构图+成本表|
+|11.34|团队一人一 Key 限额分账 team-api-key-quota-billing|📸待实操截图|控制台截图|
+|11.35|提示词模板 12 个可复制 prompt-templates-12-copyable|✍️待新写|模板库引流页|
