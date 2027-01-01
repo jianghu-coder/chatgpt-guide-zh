@@ -72,3 +72,18 @@ curl https://llai.pro/v1/responses \
 - **忽略元数据警告**：本地缺少模型参数表时的 metadata 警告不影响连通，不必当成故障。
 
 最后用 `codex exec --skip-git-repo-check "请只回复：连接成功"` 做一次端到端确认，能回复即整条链路恢复。
+
+
+---
+
+## 相关搜索：Codex 报错 401、Codex model not found、ChatGPT API 超时排查教程
+
+- [报错排查专题](README.md) · [Codex 配置教程](../02-codex/codex-custom-api-config.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
