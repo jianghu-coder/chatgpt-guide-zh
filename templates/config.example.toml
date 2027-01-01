@@ -1,0 +1,8 @@
+# Codex 配置示例
+model = "gpt-6.3-astra"
+model_provider = "llai"
+[model_providers.llai]
+name = "llai"
+base_url = "https://llai.pro/v1"
+env_key = "LLAI_API_KEY"
+wire_api = "responses"
