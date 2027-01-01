@@ -35,3 +35,18 @@ Create a portrait-oriented Japanese anime illustration of a short-haired girl ta
 1. 粘贴提示词生成；可换发型、服装、季节（樱花/雨夜）。
 2. 做壁纸时提高尺寸并留出顶部空间放时间。
 3. 镜中文字易出错，可要求「招牌文字模糊不可读」更自然。
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、动漫自拍 Prompt、AI 头像壁纸生图教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
