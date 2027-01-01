@@ -35,3 +35,18 @@ A warm editorial brand poster for DUNE men's casual shoes, a single off-white an
 1. 粘贴提示词到 ChatGPT 生图，或经来啦API 图像接口调用。
 2. 品牌名、鞋款配色按需替换；标题文字建议后期排版添加。
 3. 做电商主图时改方图尺寸并减少留白。
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、AI 品牌海报 Prompt、电商主图生图教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
