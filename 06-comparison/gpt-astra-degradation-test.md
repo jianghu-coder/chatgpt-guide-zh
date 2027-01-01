@@ -83,3 +83,18 @@ Model：gpt-6.3-astra
 ## 小结
 
 降智检测不靠感觉，靠固定题库和对照：推理、数学、代码、长上下文、指令遵循五类题一起测。配置先对齐主线（`https://llai.pro/v1` + `gpt-6.3-astra`），结果才有参考价值。
+
+
+---
+
+## 相关搜索：ChatGPT 降智检测、gpt-6.3-astra 满血版、API 中转模型实测对比
+
+- [实测对比专题](README.md) · [API 接入教程](../04-api/openai-compatible-api.md) · [报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
