@@ -67,3 +67,18 @@ curl https://llai.pro/v1/chat/completions \
 - **上下文长度**：同名模型在不同服务上的实际窗口可能不同，最容易被忽略。
 - **验证要分三步**：先发最简请求确认链路；再带参数请求看是否报错；最后开 `stream: true` 看流式分块。三步都过才算真正可用。
 - **密钥管理**：工具多了建议收敛到统一入口，免得记不住哪把 Key 对应哪家、用量也分散；真实 Key 不要进文章、截图或 Git。
+
+
+---
+
+## 相关搜索：OpenAI 兼容 API 教程、base_url 怎么填、ChatGPT API 接入报错 401 404
+
+- [API 专题](README.md) · [Codex 配置教程](../02-codex/codex-custom-api-config.md) · [报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
