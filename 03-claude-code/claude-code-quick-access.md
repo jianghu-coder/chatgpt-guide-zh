@@ -78,3 +78,18 @@ claude
 ## 小结
 
 快速接入就三步：确认 ChatGPT 主线正常 → 一键导入或手动填根域名 `https://llai.pro` + Key → 运行 `claude` 验证。记住与 Codex 的地址区别，基本一次跑通。
+
+
+---
+
+## 相关搜索：Claude Code 新手教程、Claude Code 国内配置、ANTHROPIC_BASE_URL 怎么填
+
+- [Claude Code 专题](README.md) · [CCS 一键导入](claude-code-ccs-one-click-import.md) · [ChatGPT 入门](../01-getting-started/README.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
