@@ -42,3 +42,18 @@ A cute 3D kawaii food advertisement illustration featuring an anthropomorphic ro
 - 节日版：加圣诞帽、情人节爱心、生日蜡烛
 - 系列版：同一风格做蛋糕、冰淇淋、奶茶、甜甜圈四件套
 - 品牌版：展示台换成品牌色，留白处放 Logo
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、AI 美食广告图 Prompt、3D 萌系海报教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
