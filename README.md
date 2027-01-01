@@ -20,6 +20,11 @@
 - 04-api API 接入
 - 05-troubleshooting 排错大全
 - 06-comparison 实测对比
+- 07-image-prompts AI 生图提示词
+- 08-mcp MCP 专题
+- 09-skills Skills 专题
+- 10-plugins 插件专题
+- 11-practice 实战长文
 - templates 可复制配置模板
 ## 更新日志
 见 CHANGELOG.md
