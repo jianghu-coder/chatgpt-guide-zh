@@ -63,3 +63,18 @@ codex plugin remove 插件名
 - **风险分级**：Skill 只影响行为；MCP 直接带来外部能力，装前看它要什么凭据；Plugin 两者都可能带，只从可信源安装。
 
 最后提醒：扩展机制与「用哪个模型」是两回事。模型配置仍是常规写法，例如 `base_url = "https://llai.pro/v1"`、模型 `gpt-6.3-astra`，密钥通过环境变量传入，不要写进文章或仓库。
+
+
+---
+
+## 相关搜索：Skills Plugins MCP 区别、Codex Skills 配置教程、Claude Code MCP 接入
+
+- [Skills 专题](README.md) · [MCP 专题](../08-mcp/README.md) · [Plugins 专题](../10-plugins/README.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
