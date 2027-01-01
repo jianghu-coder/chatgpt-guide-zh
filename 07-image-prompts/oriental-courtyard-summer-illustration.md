@@ -35,3 +35,18 @@ Oriental Courtyard, hand-drawn watercolor and flat illustration of a Jiangnan-st
 1. 粘贴提示词生成；换季节只需改元素（秋：枫叶桂花；冬：雪景红梅）。
 2. 做节气海报时顶部留白放文字。
 3. 想要人物可加「少女摇蒲扇乘凉」。
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、国风插画 Prompt、节气海报生图教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
