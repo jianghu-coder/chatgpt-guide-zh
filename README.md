@@ -86,3 +86,8 @@
 - [Codex 中文教程：安装配置、config.toml、自定义 API 与报错排查](https://github.com/jianghu-coder/codex-api-guide-zh)
 - [ChatGPT 生图提示词合集：复制就能用的中英文 Prompt](https://github.com/jianghu-coder/chatgpt-image-prompts-zh)
 - [Claude Code 中文教程：国内接入、CCS、Skills、Plugins 与 MCP](https://github.com/jianghu-coder/claude-code-guide-zh)
+
+
+## 学习路径提纲
+
+- [OUTLINE.md：完整学习路径提纲与用户待写清单](OUTLINE.md)
