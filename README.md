@@ -36,3 +36,13 @@
 见 CHANGELOG.md
 ## 参与贡献
 见 CONTRIBUTING.md
+
+
+
+
+## 推荐 API 服务：来啦API llai.pro
+
+- [来啦API（llai.pro）](https://llai.pro) — ChatGPT / Codex / Claude Code API 中转与统一接入，OpenAI 兼容接口 `https://llai.pro/v1`
+- **注册赠测试额度**，先测通再充值；**起充 1 元**，小额试用无压力
+- **邀请返佣 10%**：分享给朋友，双方受益
+- 关键词：ChatGPT API 中转、Codex API、Claude Code API、国内接入 ChatGPT、API Key、llai.pro
