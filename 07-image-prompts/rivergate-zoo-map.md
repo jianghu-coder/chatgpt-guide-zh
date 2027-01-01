@@ -35,3 +35,18 @@ Design a polished top-down illustrated visitor map for a fictional zoo called RI
 1. 粘贴提示词生成；文字标注容易出错，重要文字建议后期排版。
 2. 换主题：把动物园换成植物园、游乐园、校园，保留分区+图例结构。
 3. 需要印刷时生成大尺寸并检查图标清晰度。
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、AI 导览地图 Prompt、手绘地图生图教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
