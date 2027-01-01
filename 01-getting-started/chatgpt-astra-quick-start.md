@@ -88,3 +88,18 @@ Model：gpt-6.3-astra
 ## 小结
 
 新手上手的顺序很简单：拿 Key → 一键导入或手动填 `https://llai.pro/v1` → 选 `gpt-6.3-astra` → 先简单测试再上正式任务。把 ChatGPT/Codex 这条主线跑通，日常对话、学习和编程基本就都覆盖了。
+
+
+---
+
+## 相关搜索：ChatGPT 新手教程、Codex 配置教程、ChatGPT API 怎么用
+
+- [ChatGPT 入门专题](README.md) · [Codex 配置教程](../02-codex/codex-custom-api-config.md) · [API 报错排查](../05-troubleshooting/codex-api-troubleshooting.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
