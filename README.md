@@ -48,6 +48,11 @@
 - [Skills、Plugins、MCP 区别与配置教程](09-skills/skills-plugins-mcp.md)
 - 生图提示词：[3D 萌系美食广告图](07-image-prompts/3d-cute-food-ad.md) · [DUNE 休闲鞋海报](07-image-prompts/dune-mens-casual-shoe-poster.md) · [动物园导览地图](07-image-prompts/rivergate-zoo-map.md) · [东京街头动漫自拍](07-image-prompts/tokyo-street-mirror-anime-selfie.md) · [东方庭院夏日插画](07-image-prompts/oriental-courtyard-summer-illustration.md) · [人体细胞结构图解](07-image-prompts/human-cell-structure-diagram.md)
 
+
+## 学习路径提纲
+
+- [OUTLINE.md：11 专题完整学习路径提纲（316 篇）与用户待写/待实操清单](OUTLINE.md)
+
 ## 15 分钟快速开始
 
 1. 在[来啦API](https://llai.pro)注册并领取测试额度，拿到 API Key。
