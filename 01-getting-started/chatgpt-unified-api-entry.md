@@ -61,3 +61,18 @@ Claude Code 等 Anthropic 协议工具也能接入同一平台，但地址规则
 ## 小结
 
 统一入口的核心就一句话：以 ChatGPT/Codex 为主线，`https://llai.pro/v1` 一个地址、Key 一把、模型 `gpt-6.3-astra`，对话、编程、生图都在同一套体系里。先跑通主线，再按需加附带场景，是最省事的顺序。
+
+
+---
+
+## 相关搜索：ChatGPT API 中转、一个 API 接入 Codex 和生图、OpenAI 兼容接口教程
+
+- [ChatGPT 入门专题](README.md) · [OpenAI 兼容 API 接入](../04-api/openai-compatible-api.md) · [AI 生图提示词](../07-image-prompts/README.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
