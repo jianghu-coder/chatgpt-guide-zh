@@ -35,3 +35,18 @@ Create a fully labeled scientific diagram of a human animal cell, clean textbook
 1. 粘贴提示词生成；标注文字易出错，正式课件请逐项核对，必要时后期重排文字。
 2. 换主题：植物细胞加叶绿体和细胞壁；神经元、细菌同理替换结构清单。
 3. 想要无标注版练习图，在提示词中注明「不要文字标注」。
+
+
+---
+
+## 相关搜索：ChatGPT 生图提示词、AI 科普图解 Prompt、人体细胞结构图教程
+
+- [AI 生图提示词专题](README.md) · [ChatGPT 入门](../01-getting-started/README.md) · [API 接入教程](../04-api/openai-compatible-api.md)
+
+## 来啦API：ChatGPT / Codex API 中转入口
+
+- 官网注册：[https://llai.pro](https://llai.pro)（注册赠测试额度，起充 1 元，返佣 10%）
+- OpenAI 兼容 `base_url`：`https://llai.pro/v1`
+- 模型示例：`gpt-6.3-astra`
+
+[← 返回本专题](README.md) · [返回仓库首页](../README.md)
