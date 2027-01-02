@@ -99,7 +99,7 @@ claude # 在项目目录启动 Claude Code
 
 ## 下一步
 
-上一篇 S1 是 [Codex 国内完整教程总纲](../02-codex/2-23-codex-codex-china-complete-guide.md)，两个工具的思路一致：环境、安装、配置、只读验证。Claude Code 的深挖内容在卫星仓 [claude-code-guide-zh](https://github.com/jianghu-coder/claude-code-guide-zh)：先看 [CLAUDE.md 模板库](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/a07-claude-md-templates.md) 让它按你的项目规矩干活，再看 [Claude Code 命令速查](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/docs/a08-claude-code-cheatsheet.md)。下一篇 S3 讲 ChatGPT 注册登录验证码怎么排查。
+上一篇 S1 是 [Codex 国内完整教程总纲](../02-codex/2-23-codex-codex-china-complete-guide.md)，两个工具的思路一致：环境、安装、配置、只读验证。Claude Code 的深挖内容在卫星仓 [claude-code-guide-zh](https://github.com/jianghu-coder/claude-code-guide-zh)：先看 [CLAUDE.md 模板库](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/a-basics/a7-claude-md.md) 让它按你的项目规矩干活，再看 [Claude Code 命令速查](https://github.com/jianghu-coder/claude-code-guide-zh/blob/main/a-basics/a8-claude-code.md)。下一篇 S3 讲 ChatGPT 注册登录验证码怎么排查。
 
 ---
 
