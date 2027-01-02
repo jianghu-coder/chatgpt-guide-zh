@@ -3,7 +3,7 @@
 > 模型口径：`gpt-6.3-astra`；API 地址：`llai.pro/v1`（base_url 填 `https://llai.pro/v1`）。本提纲先把全部要写的篇目一次列完：缺失篇目逐篇给长尾标题、一句话提纲、待补内容/截图清单，后续按状态逐篇迁移或新写。
 > 路径设计参考（只学结构、不抄内容）：OpenAI/ChatGPT 官方文档「快速入门→基础概念→功能→配置→开发者→安全」、Claude Code 官方文档「安装配置→工作流→Skills/Plugins/MCP/Hooks 扩展→排错」、头部中文教程仓「路线图分阶段+每篇可复制命令/配置+报错索引」的组织方式。
 > 状态：✅已发布｜🔄待迁移（源编号：csdn=CSDN推广55篇、接入=教程/接入教程57工具、生图=ai生图提示词52主题、推广=推广专题108选题，均出自私有素材仓 sub2_doc，本仓不改该仓）｜✍️待新写｜📸待实操截图（有源稿但须补真实界面截图后发布）。
-> 本仓共 **316 篇**：✅已发布 16｜🔄待迁移 155｜✍️待新写 34｜📸待实操截图 111。卫星仓分工：codex-api-guide-zh（Codex 深挖）、chatgpt-image-prompts-zh（生图深挖）、claude-code-guide-zh（Claude Code 深挖），标题角度与本仓错开、不重复。
+> 本仓共 **316 篇**：✅已发布 20｜🔄待迁移 155｜✍️待新写 34｜📸待实操截图 107。卫星仓分工：codex-api-guide-zh（Codex 深挖）、chatgpt-image-prompts-zh（生图深挖）、claude-code-guide-zh（Claude Code 深挖），标题角度与本仓错开、不重复。
 
 ## 01 入门与国内接入（10篇：入门→配置→进阶→排错）
 |序号|长尾标题|状态|一句话提纲＋待补|
@@ -167,18 +167,18 @@
 |7.1|[ChatGPT 生图提示词入门：中英文 Prompt 怎么写才出好图](07-image-prompts/7-1-chatgpt-prompt.md)|🔄待迁移-csdn02|提示词结构教学；待补：好坏对照图|
 |7.2|[AI 生图进阶：构图、光影、风格词组合公式](07-image-prompts/7-2-ai.md)|🔄待迁移-csdn33|公式拆解；待补：同题多风格图|
 |7.3|[生图提示词避坑：手指崩坏、文字乱码怎么修](07-image-prompts/7-3-article.md)|🔄待迁移-csdn43a|翻车修复法；待补：翻车/修复对照图|
-|7.4|[3D 萌系美食广告图提示词：中英文 Prompt 复制版](07-image-prompts/7-4-3d-prompt.md)|🔄待迁移-生图01|构图/光影/风格拆解+变体；待补：成图|
+|7.4|[3D 萌系美食广告图提示词：中英文 Prompt 复制版](07-image-prompts/7-4-3d-prompt.md)|✅已发布|构图/光影/风格拆解+变体；待补：成图|
 |7.5|品牌男士休闲鞋海报提示词（DUNE 风）|✅已发布|已发布（海报类）|
 |7.6|动物园导览地图提示词：信息图式地图怎么画|✅已发布|已发布（地图类）|
-|7.7|[东京街头后视镜动漫自拍提示词](07-image-prompts/7-7-article.md)|🔄待迁移-生图04|同上；待补：成图|
-|7.8|[东方庭院夏日插画提示词](07-image-prompts/7-8-article.md)|🔄待迁移-生图05|同上；待补：成图|
+|7.7|[东京街头后视镜动漫自拍提示词](07-image-prompts/7-7-article.md)|✅已发布|同上；待补：成图|
+|7.8|[东方庭院夏日插画提示词](07-image-prompts/7-8-article.md)|✅已发布|同上；待补：成图|
 |7.9|人体细胞结构图解提示词：科普信息图画法|✅已发布|已发布（科普图类）|
 |7.10|[优雅人像写真提示词：光影与质感词库](07-image-prompts/7-10-article.md)|🔄待迁移-生图07|同上；待补：成图|
-|7.11|伦敦地标手绘等距地图插画提示词|✅已发布|已发布（地图类）|
+|7.11|伦敦地标手绘等距地图插画提示词|🔄待迁移-生图08|已发布（地图类）|
 |7.12|[冬日蕾丝裙动漫少女插画提示词](07-image-prompts/7-12-article.md)|🔄待迁移-生图09|同上；待补：成图|
 |7.13|[动漫风海边小镇漫步提示词](07-image-prompts/7-13-article.md)|🔄待迁移-生图10|同上；待补：成图|
 |7.14|[动漫风蒲公英少女提示词](07-image-prompts/7-14-article.md)|🔄待迁移-生图11|同上；待补：成图|
-|7.15|华山游览导览图提示词：景区地图画法|✅已发布|已发布（导览图类）|
+|7.15|华山游览导览图提示词：景区地图画法|🔄待迁移-生图12|已发布（导览图类）|
 |7.16|[南亚青年花田写真提示词](07-image-prompts/7-16-article.md)|🔄待迁移-生图13|同上；待补：成图|
 |7.17|[双色西装时尚人像提示词](07-image-prompts/7-17-article.md)|🔄待迁移-生图14|同上；待补：成图|
 |7.18|[哥特风悬浮面具大厅提示词](07-image-prompts/7-18-article.md)|🔄待迁移-生图15|同上；待补：成图|
@@ -209,7 +209,7 @@
 |7.43|[立体贺卡房屋场景提示词](07-image-prompts/7-43-article.md)|🔄待迁移-生图40|同上；待补：成图|
 |7.44|[童话风拟人昆虫角色提示词](07-image-prompts/7-44-article.md)|🔄待迁移-生图41|同上；待补：成图|
 |7.45|[精品香水晚间梳妆台静物提示词](07-image-prompts/7-45-article.md)|🔄待迁移-生图42|同上；待补：成图|
-|7.46|蓝闪蝶微观结构科普信息图提示词|✅已发布|已发布（科普图类）|
+|7.46|蓝闪蝶微观结构科普信息图提示词|🔄待迁移-生图43|已发布（科普图类）|
 |7.47|[西游记主题艺术海报提示词](07-image-prompts/7-47-article.md)|🔄待迁移-生图44|同上；待补：成图|
 |7.48|[豪华汽车品牌海报提示词](07-image-prompts/7-48-article.md)|🔄待迁移-生图45|同上；待补：成图|
 |7.49|[赛博朋克夜街人像提示词](07-image-prompts/7-49-article.md)|🔄待迁移-生图46|同上；待补：成图|
@@ -420,8 +420,8 @@ Day2：S11 Codex额度与5小时限额、Plus够不够（截图：额度面板�
 ## 01 入门与国内接入（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|1.11|[ChatGPT 注册登录验证码教程 chatgpt-signup-login-code](01-getting-started/1-11-chatgpt-chatgpt-signup-login-code.md)|📸待实操截图|S级；截图：登录成功页打码|
-|1.12|[ChatGPT Plus 付款失败付了还是 Free 怎么办 chatgpt-plus-payment-failed](01-getting-started/1-12-chatgpt-plus-free-chatgpt-plus-payment.md)|📸待实操截图|S级；截图：订阅状态|
+|1.11|[ChatGPT 注册登录验证码教程 chatgpt-signup-login-code](01-getting-started/1-11-chatgpt-chatgpt-signup-login-code.md)|✅已发布|S级；截图：登录成功页打码|
+|1.12|[ChatGPT Plus 付款失败付了还是 Free 怎么办 chatgpt-plus-payment-failed](01-getting-started/1-12-chatgpt-plus-free-chatgpt-plus-payment.md)|✅已发布|S级；截图：订阅状态|
 |1.13|[ChatGPT 免费版够不够 免费 vs Plus vs API 对比 chatgpt-free-vs-plus-vs-api](01-getting-started/1-13-chatgpt-vs-plus-vs-api-chatgpt.md)|📸待实操截图|S级；额度价格对照表|
 |1.14|[ChatGPT 手机 App 国内下载登录教程 chatgpt-mobile-app-login](01-getting-started/1-14-chatgpt-app-chatgpt-mobile-app-login.md)|📸待实操截图|S级；App截图|
 |1.15|[ChatGPT 写作办公提示词入门 chatgpt-writing-office-prompts](01-getting-started/1-15-chatgpt-chatgpt-writing-office-prompts.md)|✍️待新写|周报/邮件/总结模板|
@@ -432,13 +432,13 @@ Day2：S11 Codex额度与5小时限额、Plus够不够（截图：额度面板�
 ## 02 Codex 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|2.23|[Codex 国内完整教程保姆级总纲 codex-china-complete-guide](02-codex/2-23-codex-codex-china-complete-guide.md)|📸待实操截图|S级hub；安装到第一条指令|
+|2.23|[Codex 国内完整教程保姆级总纲 codex-china-complete-guide](02-codex/2-23-codex-codex-china-complete-guide.md)|✅已发布|S级hub；安装到第一条指令|
 |2.24|[Codex 额度 5 小时限额 Plus 够不够 codex-quota-limit-plus](02-codex/2-24-codex-5-plus-codex-quota-limit.md)|📸待实操截图|S级；额度面板截图|
 
 ## 03 Claude Code 专题（新增）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|3.12|[Claude Code 国内安装配置保姆级 claude-code-china-setup-guide](03-claude-code/3-12-claude-code-claude-code-china-setup.md)|📸待实操截图|S级hub|
+|3.12|[Claude Code 国内安装配置保姆级 claude-code-china-setup-guide](03-claude-code/3-12-claude-code-claude-code-china-setup.md)|✅已发布|S级hub|
 |3.13|[Claude Code settings.json 配 base_url claude-code-settings-base-url](03-claude-code/3-13-claude-code-settings-json-base-url.md)|📸待实操截图|S级；配置截图|
 |3.14|[Claude Code 上下文满了 compact 怎么办 claude-code-context-compact](03-claude-code/3-14-claude-code-compact-claude-code-context.md)|📸待实操截图|上下文占用截图|
 |3.15|[Claude Code 权限模式怎么选 claude-code-permission-modes](03-claude-code/3-15-claude-code-claude-code-permission-modes.md)|✍️待新写|权限弹窗截图|
