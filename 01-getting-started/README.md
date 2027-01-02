@@ -9,6 +9,8 @@
 | [ChatGPT 6.3 Astra 新手快速上手指南：注册、API Key 与第一次调用教程](chatgpt-astra-quick-start.md) | 第一次用 ChatGPT API 怎么跑通 |
 | [国内怎么接入 ChatGPT API？Codex 配置教程（Cursor 等工具同样适用）](china-chatgpt-api-codex-setup.md) | 国内网络下 Codex / Cursor 怎么配置 |
 | [国内怎么接入 ChatGPT？把 Codex、对话和 AI 生图统一到一个 API 入口](chatgpt-unified-api-entry.md) | 一个 API 入口管多个工具怎么做 |
+| [ChatGPT 注册收不到验证码怎么办？注册、登录、验证码收不到完整排查](1-11-chatgpt-chatgpt-signup-login-code.md) | 注册登录卡在验证码怎么排查 ✅已发布 |
+| [ChatGPT Plus 付款失败怎么办？付了钱还是 Free 的排查顺序](1-12-chatgpt-plus-free-chatgpt-plus-payment.md) | 付了 Plus 还是 Free 怎么核对 ✅已发布 |
 
 ## 常见问题
 
