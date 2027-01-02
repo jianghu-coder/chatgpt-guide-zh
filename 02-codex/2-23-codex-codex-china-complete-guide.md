@@ -94,7 +94,7 @@ codex
 
 ## 下一步
 
-这篇是总纲：环境、安装、配置、验证四关都过了，再按问题去深挖。配置字段逐项解释和更多客户端接法，见卫星仓 [codex-api-guide-zh](https://github.com/jianghu-coder/codex-api-guide-zh)；任务怎么写才不翻车，看同仓 [Codex 任务提示词模板](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/b12-codex-prompt-template.md)；遇到 401/403，看 [Codex 401/403 排查](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/c07-codex-401-403-auth.md)。下一篇（S2）是 Claude Code 国内安装配置总纲，思路相同、配置位置不同。主仓内可继续看 [完整学习路径提纲](../OUTLINE.md)。
+这篇是总纲：环境、安装、配置、验证四关都过了，再按问题去深挖。配置字段逐项解释和更多客户端接法，见卫星仓 [codex-api-guide-zh](https://github.com/jianghu-coder/codex-api-guide-zh)；任务怎么写才不翻车，看同仓 [Codex 任务提示词模板](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/b-advanced/b12-codex.md)；遇到 401/403，看 [Codex 401/403 排查](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/c-troubleshooting/c7-codex-401-403-key.md)。下一篇（S2）是 Claude Code 国内安装配置总纲，思路相同、配置位置不同。主仓内可继续看 [完整学习路径提纲](../OUTLINE.md)。
 
 ---
 
