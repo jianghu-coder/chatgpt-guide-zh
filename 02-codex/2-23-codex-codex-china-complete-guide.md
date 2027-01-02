@@ -33,7 +33,7 @@ codex --version
 
 ### 第 3 步：准备 Key 并写入环境变量
 
-到来啦API（https://llai.pro）注册后在控制台创建 API Key，只复制一次并妥善保存。把 Key 放进环境变量，而不是写进 `config.toml` 提交到仓库：
+到[来啦API](https://llai.pro)注册后在控制台创建 API Key，只复制一次并妥善保存。把 Key 放进环境变量，而不是写进 `config.toml` 提交到仓库：
 
 ```powershell
 # Windows PowerShell（当前窗口临时生效）
