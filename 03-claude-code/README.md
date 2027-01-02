@@ -8,6 +8,7 @@
 |---|---|
 | [先跑通 ChatGPT/Codex，再一键导入 Claude Code：国内最省事的 CCS 配置法](claude-code-ccs-one-click-import.md) | Claude Code 供应商怎么一键配置 |
 | [ChatGPT 主线之外，快速接入 Claude Code 新手教程](claude-code-quick-access.md) | Claude Code 新手怎么快速接入 |
+| [Claude Code 国内怎么安装配置？从装好到能对话保姆级教程](3-12-claude-code-claude-code-china-setup.md) | 国内安装配置全流程 ✅已发布 |
 
 ## 常见问题
 
