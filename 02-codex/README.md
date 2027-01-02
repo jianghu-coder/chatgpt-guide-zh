@@ -9,6 +9,7 @@
 | [Codex 自定义 API 配置教程：config.toml、base_url 与模型设置](codex-custom-api-config.md) | Codex 怎么接第三方 API、配置文件怎么写 |
 | [国内使用 ChatGPT / Codex 配置教程](../01-getting-started/china-chatgpt-api-codex-setup.md) | 国内网络下 ChatGPT 与 Codex 怎么配置 |
 | [Codex API 报错排查教程](../05-troubleshooting/codex-api-troubleshooting.md) | 401、超时、模型不存在等报错怎么查 |
+| [Codex 国内怎么用？安装、配置 API 到第一条指令保姆级完整教程](2-23-codex-codex-china-complete-guide.md) | 国内从安装到跑通第一条指令 ✅已发布 |
 
 ## 常见问题
 
