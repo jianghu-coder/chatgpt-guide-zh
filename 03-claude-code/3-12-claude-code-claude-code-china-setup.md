@@ -31,7 +31,7 @@ claude --version
 
 ### 第 3 步：准备 Key
 
-到来啦API（https://llai.pro）注册，在控制台创建 API Key 并复制保存。Key 只放本机环境变量，不写进项目仓库、不发到群聊、不截图外发。
+到[来啦API](https://llai.pro)注册，在控制台创建 API Key 并复制保存。Key 只放本机环境变量，不写进项目仓库、不发到群聊、不截图外发。
 
 ### 第 4 步：设置环境变量
 
